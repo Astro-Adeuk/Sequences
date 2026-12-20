@@ -4,7 +4,7 @@
   "Strategy": {
     "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
   },
-  "Name": "Advanced Sequence",
+  "Name": "NGC-7635-Complete-with-remote-copy",
   "Conditions": {
     "$id": "2",
     "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
@@ -418,7 +418,7 @@
                         {
                           "$id": "53",
                           "$type": "NINA.Sequencer.SequenceItem.Utility.Annotation, NINA.Sequencer",
-                          "Text": "Check connection to main PC and tun on Awake!",
+                          "Text": "Check connection to main PC and tun on Awake! {\\\\MAIN-ASTRO-PC\\Astro-Transfer\\Data_From_Telescope}",
                           "Parent": {
                             "$ref": "45"
                           },
